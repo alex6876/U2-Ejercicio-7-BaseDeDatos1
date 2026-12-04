@@ -234,6 +234,7 @@ El sistema modela una estructura de datos relacional para la administración int
 * Un huésped puede registrar distintas estancias en el hotel en diferentes oportunidades.
 
 
+<img width="960" height="1280" alt="7" src="https://github.com/user-attachments/assets/e185e542-511a-4497-96d1-f7b51445fc52" />
 
 
 7. Estancia ↔ Consumo (Relación 1:N):
